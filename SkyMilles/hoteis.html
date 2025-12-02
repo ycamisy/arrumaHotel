@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de Hotéis - SkyMilles</title>
+    <link rel="stylesheet" href="css.css">
+    <link rel="stylesheet" href="hoteis.css">
+    <!-- Adicionar Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Cabeçalho -->
+    <header id="header">
+        <a href="http://localhost/dashboard/SkyMilles/"><img id="Logo"
+            src="https://i.postimg.cc/nLnYq7Fp/logo-Sky-Milles.png" alt="Logo SkyMilles"></a>
+        <a id="NomeMarca" href="index.html"><span>SKY</span>MILLES</a>
+
+        <!-- Barra de pesquisa -->
+        <div class="search-container">
+            <div class="search-wrapper">
+                <div class="search-input-container" id="searchInputContainer">
+                    <input type="text" id="search-input" placeholder="Buscar destinos...">
+                </div>
+                <img class="lupa" id="searchIcon" src="https://cdn-icons-png.flaticon.com/512/54/54481.png" alt="Buscar">
+            </div>
+        </div>
+
+        <!-- Menu Desktop -->
+        <nav id="main-nav">
+            <button class="ButtonMenu" onclick="location.href='destaques.html'">Destaques</button>
+            <button class="ButtonMenu" onclick="location.href='pacotes.html'">Pacotes Promocionais</button>
+            <button class="ButtonMenu" onclick="location.href='conheca.html'">Conheça a Sky Milles</button>
+        </nav>
+
+        <!-- Perfil e Botão Hambúrguer -->
+        <div class="header-right">
+            <div class="perfil-container">
+                <img class="perfil" src="https://i.postimg.cc/qMvvdyYp/download-3.jpg" alt="Sua Foto" id="perfil-img">
+                <div class="dropdown-menu" id="dropdown-menu">
+                    <button onclick="location.href='login.html'">Login</button>
+                    <button onclick="location.href='cadastro.html'">Cadastrar</button>
+                </div>
+            </div>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Overlay escuro para mobile -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Menu Mobile Lateral -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <button class="back-arrow" id="back-arrow">←</button>
+            <span class="mobile-menu-title">Faça seu login</span>
+            <div class="mobile-perfil-container">
+                <img class="mobile-menu-perfil" src="https://i.postimg.cc/qMvvdyYp/download-3.jpg" alt="Perfil" id="mobile-perfil-img">
+                <div class="mobile-dropdown-menu" id="mobile-dropdown-menu">
+                    <button onclick="location.href='login.html'">Login</button>
+                    <button onclick="location.href='cadastro.html'">Cadastrar</button>
+                </div>
+            </div>
+        </div>
+        <nav class="mobile-menu-nav">
+            <button class="mobile-menu-item" onclick="location.href='index.html'">DESTAQUES</button>
+            <button class="mobile-menu-item" onclick="location.href='pacotes.html'">PACOTES</button>
+            <button class="mobile-menu-item" onclick="location.href='conheca.html'">CONHEÇA A SKY MILLES</button>
+        </nav>
+        <div class="mobile-menu-footer">
+            <img src="https://i.postimg.cc/nLnYq7Fp/logo-Sky-Milles.png" alt="Logo SkyMilles">
+            <div class="mobile-menu-footer-text"><span>SKY</span>MILLES</div>
+        </div>
+    </div>
+
+    <!-- Overlay escuro para mobile -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Menu Mobile Lateral -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <button class="back-arrow" id="back-arrow">←</button>
+            <span class="mobile-menu-title">Menu</span>
+            <div class="mobile-perfil-container">
+                <img class="mobile-menu-perfil" src="https://i.postimg.cc/qMvvdyYp/download-3.jpg" alt="Perfil" id="mobile-perfil-img">
+                <div class="mobile-dropdown-menu" id="mobile-dropdown-menu">
+                    <button onclick="location.href='login.html'">Login</button>
+                    <button onclick="location.href='cadastro.html'">Cadastrar</button>
+                </div>
+            </div>
+        </div>
+        <nav class="mobile-menu-nav">
+            <button class="mobile-menu-item">DESTAQUES</button>
+            <button class="mobile-menu-item" onclick="location.href='pacotes.html'">PACOTES</button>
+            <button class="mobile-menu-item active" onclick="location.href='hoteis.html'">HOTÉIS</button>
+        </nav>
+        <!-- Logo no rodapé do menu -->
+        <div class="mobile-menu-footer">
+            <img src="https://i.postimg.cc/nLnYq7Fp/logo-Sky-Milles.png" alt="Logo SkyMilles">
+            <div class="mobile-menu-footer-text"><span>SKY</span>MILLES</div>
+        </div>
+    </div>
+
+    <!-- Banner Principal -->
+    <section class="banner-hoteis">
+        <h1>Encontre o Hotel Perfeito</h1>
+        <p>Milhares de opções de hospedagem para sua viagem dos sonhos</p>
+    </section>
+
+    <!-- Filtros de Busca -->
+    <section class="filtros-section">
+        <div class="filtros-grid">
+            <div class="filtro-item">
+                <label for="destino">Destino</label>
+                <input type="text" id="destino" placeholder="Para onde você vai?">
+            </div>
+            <div class="filtro-item">
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin">
+            </div>
+            <div class="filtro-item">
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout">
+            </div>
+            <div class="filtro-item">
+                <label for="hospedes">Hóspedes</label>
+                <select id="hospedes">
+                    <option>1 pessoa</option>
+                    <option>2 pessoas</option>
+                    <option>3 pessoas</option>
+                    <option>4+ pessoas</option>
+                </select>
+            </div>
+            <button class="btn-buscar" onclick="buscarHoteis()">Buscar Hotéis</button>
+        </div>
+    </section>
+
+    <!-- Diferenciais da SkyMilles para Hotéis -->
+    <section class="diferenciais-hoteis-section">
+        <div class="container">
+            <h2 class="section-title" id="b">Por que reservar conosco?</h2>
+            <div class="diferenciais-hoteis-grid">
+                <div class="diferencial-hotel-card">
+                    <div class="diferencial-hotel-icon">
+                        💰
+                    </div>
+                    <h3>Melhores Preços</h3>
+                    <p>Garantimos os menores preços do mercado com price match garantido.</p>
+                </div>
+
+                <div class="diferencial-hotel-card">
+                    <div class="diferencial-hotel-icon">
+                        🔒
+                    </div>
+                    <h3>Reserva Segura</h3>
+                    <p>Seus dados e transações são 100% protegidas com criptografia SSL.</p>
+                </div>
+
+                <div class="diferencial-hotel-card">
+                    <div class="diferencial-hotel-icon">
+                        📞
+                    </div>
+                    <h3>Suporte 24/7</h3>
+                    <p>Equipe pronta para ajudar a qualquer hora durante sua viagem.</p>
+                </div>
+
+                <div class="diferencial-hotel-card">
+                    <div class="diferencial-hotel-icon">
+                        ↩️
+                    </div>
+                    <h3>Cancelamento Grátis</h3>
+                    <p>Cancele até 48h antes sem custos adicionais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorias de Hotéis -->
+    <section class="categorias-section">
+        <h2 class="section-title" id="a">Explore por Categoria</h2>
+        <div class="categorias-grid">
+            <div class="categoria-card" onclick="filtrarCategoria('luxo')">
+                <img class="categoria-img" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500"
+                    alt="Luxo">
+                <div class="categoria-overlay">
+                    <div class="categoria-nome">Hotéis de Luxo</div>
+                    <div class="categoria-qtd">150+ hotéis</div>
+                </div>
+            </div>
+            <div class="categoria-card" onclick="filtrarCategoria('praia')">
+                <img class="categoria-img" src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500"
+                    alt="Praia">
+                <div class="categoria-overlay">
+                    <div class="categoria-nome">Resort de Praia</div>
+                    <div class="categoria-qtd">280+ resorts</div>
+                </div>
+            </div>
+            <div class="categoria-card" onclick="filtrarCategoria('negocios')">
+                <img class="categoria-img" src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500"
+                    alt="Negócios">
+                <div class="categoria-overlay">
+                    <div class="categoria-nome">Hotéis Executivos</div>
+                    <div class="categoria-qtd">200+ hotéis</div>
+                </div>
+            </div>
+            <div class="categoria-card" onclick="filtrarCategoria('familia')">
+                <img class="categoria-img" src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500"
+                    alt="Família">
+                <div class="categoria-overlay">
+                    <div class="categoria-nome">Para Famílias</div>
+                    <div class="categoria-qtd">320+ opções</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lista de Hotéis -->
+    <section class="hoteis-container">
+        <h2 class="section-title" id="a">Hotéis em Destaque</h2>
+        <div class="hoteis-grid" id="hoteis-grid">
+            <!-- Hotel 1 -->
+            <div class="hotel-card">
+                <div class="hotel-image">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&h=300&fit=crop" alt="Hotel de Luxo">
+                    <div class="hotel-rating">⭐ 4.9</div>
+                </div>
+                <div class="hotel-content">
+                    <h3>Grand Hotel Paris</h3>
+                    <p class="hotel-location">📍 Paris, França</p>
+                    <p class="hotel-description">Hotel de luxo com vista para a Torre Eiffel, spa completo e restaurante Michelin.</p>
+                    <div class="hotel-amenities">
+                        <span class="amenity-badge">🏊 Piscina</span>
+                        <span class="amenity-badge">🍽️ Restaurante</span>
+                        <span class="amenity-badge">💼 Business</span>
+                        <span class="amenity-badge">🎵 Entretenimento</span>
+                    </div>
+                    <div class="hotel-footer">
+                        <div class="hotel-price">
+                            <span class="price-label">A partir de</span>
+                            <span class="price-value">R$ 1.250/noite</span>
+                        </div>
+                        <button class="btn-reserve-hotel" onclick="location.href='./pagamento.html'">Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hotel 2 -->
+            <div class="hotel-card">
+                <div class="hotel-image">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&h=300&fit=crop" alt="Resort de Praia">
+                    <div class="hotel-rating">⭐ 4.8</div>
+                </div>
+                <div class="hotel-content">
+                    <h3>Maldivas Paradise Resort</h3>
+                    <p class="hotel-location">📍 Maldivas</p>
+                    <p class="hotel-description">Resort all-inclusive em paraíso tropical com bungalôs sobre a água e mergulho.</p>
+                    <div class="hotel-amenities">
+                        <span class="amenity-badge">🏝️ Praia Privada</span>
+                        <span class="amenity-badge">🤿 Mergulho</span>
+                        <span class="amenity-badge">🧖 Spa</span>
+                        <span class="amenity-badge">🍹 Bar</span>
+                    </div>
+                    <div class="hotel-footer">
+                        <div class="hotel-price">
+                            <span class="price-label">A partir de</span>
+                            <span class="price-value">R$ 2.800/noite</span>
+                        </div>
+                        <button class="btn-reserve-hotel" onclick="location.href='./pagamento.html'">Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hotel 3 -->
+            <div class="hotel-card">
+                <div class="hotel-image">
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=500&h=300&fit=crop" alt="Hotel Executivo">
+                    <div class="hotel-rating">⭐ 4.7</div>
+                </div>
+                <div class="hotel-content">
+                    <h3>Business Elite Hotel</h3>
+                    <p class="hotel-location">📍 São Paulo, Brasil</p>
+                    <p class="hotel-description">Hotel executivo no coração de São Paulo, perfeito para negócios com todo conforto.</p>
+                    <div class="hotel-amenities">
+                        <span class="amenity-badge">💼 Salas Reunião</span>
+                        <span class="amenity-badge">📡 WiFi 5G</span>
+                        <span class="amenity-badge">🏋️ Academia</span>
+                        <span class="amenity-badge">☕ Café</span>
+                    </div>
+                    <div class="hotel-footer">
+                        <div class="hotel-price">
+                            <span class="price-label">A partir de</span>
+                            <span class="price-value">R$ 450/noite</span>
+                        </div>
+                        <button class="btn-reserve-hotel" onclick="location.href='./pagamento.html'">Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hotel 4 -->
+            <div class="hotel-card">
+                <div class="hotel-image">
+                    <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=500&h=300&fit=crop" alt="Hotel Família">
+                    <div class="hotel-rating">⭐ 4.9</div>
+                </div>
+                <div class="hotel-content">
+                    <h3>Family Fun Resort Orlando</h3>
+                    <p class="hotel-location">📍 Orlando, EUA</p>
+                    <p class="hotel-description">Resort perfeito para famílias com parques, piscinas aquecidas e entretenimento.</p>
+                    <div class="hotel-amenities">
+                        <span class="amenity-badge">🎢 Parques Próximos</span>
+                        <span class="amenity-badge">🏊 Piscinas</span>
+                        <span class="amenity-badge">🎮 Recreação</span>
+                        <span class="amenity-badge">👨‍👩‍👧‍👦 Kids Club</span>
+                    </div>
+                    <div class="hotel-footer">
+                        <div class="hotel-price">
+                            <span class="price-label">A partir de</span>
+                            <span class="price-value">R$ 650/noite</span>
+                        </div>
+                        <button class="btn-reserve-hotel" onclick="location.href='./pagamento.html'">Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hotel 5 -->
+            <div class="hotel-card">
+                <div class="hotel-image">
+                    <img src="https://images.unsplash.com/photo-1564501049351-8f12dd177467?w=500&h=300&fit=crop" alt="Hotel Boutique">
+                    <div class="hotel-rating">⭐ 4.8</div>
+                </div>
+                <div class="hotel-content">
+                    <h3>Rio Boutique Hotel</h3>
+                    <p class="hotel-location">📍 Rio de Janeiro, Brasil</p>
+                    <p class="hotel-description">Boutique hotel charmoso com vista para o Cristo Redentor, design moderno.</p>
+                    <div class="hotel-amenities">
+                        <span class="amenity-badge">🎨 Design Moderno</span>
+                        <span class="amenity-badge">🍜 Culinária Local</span>
+                        <span class="amenity-badge">🧘 Yoga</span>
+                        <span class="amenity-badge">📸 Mirante</span>
+                    </div>
+                    <div class="hotel-footer">
+                        <div class="hotel-price">
+                            <span class="price-label">A partir de</span>
+                            <span class="price-value">R$ 580/noite</span>
+                        </div>
+                        <button class="btn-reserve-hotel" onclick="location.href='./pagamento.html'">Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hotel 6 -->
+            <div class="hotel-card">
+                <div class="hotel-image">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=300&fit=crop" alt="Hotel Tóquio">
+                    <div class="hotel-rating">⭐ 4.7</div>
+                </div>
+                <div class="hotel-content">
+                    <h3>Shinjuku Luxury Tower</h3>
+                    <p class="hotel-location">📍 Tóquio, Japão</p>
+                    <p class="hotel-description">Hotel de luxo com banhos termais, culinária japonesa autêntica e vistas panorâmicas.</p>
+                    <div class="hotel-amenities">
+                        <span class="amenity-badge">♨️ Onsen</span>
+                        <span class="amenity-badge">🍱 Culinária</span>
+                        <span class="amenity-badge">🏙️ Vista</span>
+                        <span class="amenity-badge">🎎 Cultura</span>
+                    </div>
+                    <div class="hotel-footer">
+                        <div class="hotel-price">
+                            <span class="price-label">A partir de</span>
+                            <span class="price-value">R$ 980/noite</span>
+                        </div>
+                        <button class="btn-reserve-hotel" onclick="location.href='./pagamento.html'">Reservar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estatísticas -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label">Hotéis Parceiros</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500K+</div>
+                    <div class="stat-label">Hóspedes Satisfeitos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">180+</div>
+                    <div class="stat-label">Países</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.8★</div>
+                    <div class="stat-label">Avaliação Média</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="depoimentos-hoteis-section">
+        <div class="container">
+            <h2 class="section-title" id="b">Histórias de Viagens Inesquecíveis</h2>
+            <div class="depoimentos-hoteis-grid">
+                <div class="depoimento-hotel-card">
+                    <div class="depoimento-stars">★★★★★</div>
+                    <p>"Encontrei o hotel mais lindo de Barcelona por um preço incrível! A SkyMilles tornou minha lua de mel perfeita."</p>
+                    <div class="depoimento-author">
+                        <img src="https://i.pravatar.cc/100?img=1" alt="Cliente">
+                        <div>
+                            <strong>Carla Martins</strong>
+                            <span>São Paulo, SP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-hotel-card">
+                    <div class="depoimento-stars">★★★★★</div>
+                    <p>"O atendimento foi excepcional! Tive um problema na reserva e foi resolvido em minutos. Muito obrigado!"</p>
+                    <div class="depoimento-author">
+                        <img src="https://i.pravatar.cc/100?img=12" alt="Cliente">
+                        <div>
+                            <strong>Ricardo Costa</strong>
+                            <span>Rio de Janeiro, RJ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-hotel-card">
+                    <div class="depoimento-stars">★★★★★</div>
+                    <p>"Comparei com outros sites e achei bem mais barato aqui. Voltei a usar e recomendo para todos!"</p>
+                    <div class="depoimento-author">
+                        <img src="https://i.pravatar.cc/100?img=5" alt="Cliente">
+                        <div>
+                            <strong>Fernanda Silva</strong>
+                            <span>Belo Horizonte, MG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="cta-hoteis-section">
+        <div class="container">
+            <h2>Pronto para sua próxima aventura?</h2>
+            <p>Reserve agora e ganhe desconto de até 20% no programa de fidelidade SkyMilles</p>
+            <button class="btn-cta-hoteis" onclick="document.getElementById('destino').focus()">Começar Busca</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-column">
+                    <h3>Nossos Serviços</h3>
+                    <ul>
+                        <li><a href="passagens.html">Passagens Aéreas</a></li>
+                        <li><a href="hoteis.html">Reserva de Hotéis</a></li>
+                        <li><a href="pacotes.html">Pacotes Promocionais</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Institucional</h3>
+                    <ul>
+                        <li><a href="conheca.html">Conheça a Sky Milles</a></li>
+                        <li><a href="termos.html">Termos de Serviço</a></li>
+                        <li><a href="privacidade.html">Políticas de Privacidade</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Ajuda</h3>
+                    <ul>
+                        <li><a href="perguntas.html">Perguntas Frequentes</a></li>
+                        <li><a href="suporte.html">Central de Suporte</a></li>
+                        <li><a href="status-voo.html">Status de Voo</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Formas de Pagamento</h3>
+                    <div class="payment-methods">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg"
+                            alt="Mastercard">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa">
+                        <img src="https://i.postimg.cc/ZnqJNwgm/boleto.png" alt="Boleto">
+                        <img src="https://i.postimg.cc/zvfqhxMv/pix.png" alt="Pix">
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-brand">
+                    <a href="index.html"><img src="https://i.postimg.cc/nLnYq7Fp/logo-Sky-Milles.png"
+                            alt="Logo SkyMilles"></a>
+                    <div class="footer-brand-text"><span>SKY</span>MILLES</div>
+                </div>
+
+                <div class="footer-social">
+                    <span>Entre em contato</span>
+                    <div class="social-links">
+                        <a href="#" title="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" /></svg></a>
+                        <a href="#" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" /></svg></a>
+                        <a href="#" title="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="url(#instagram-gradient)"><defs><linearGradient id="instagram-gradient" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#FD5949;stop-opacity:1" /><stop offset="50%" style="stop-color:#D6249F;stop-opacity:1" /><stop offset="100%" style="stop-color:#285AEB;stop-opacity:1" /></linearGradient></defs><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03z" /></svg></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-copyright">
+                © 2025 SkyMilles. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1112 @@
+/* ==================== BANNER ==================== */
+.banner-hoteis {
+    background: #4d9fb8;
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+}
+
+.banner-hoteis h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.banner-hoteis p {
+    font-size: 18px;
+    opacity: 0.95;
+}
+
+/* ==================== FILTROS ==================== */
+.filtros-section {
+    background: white;
+    max-width: 1200px;
+    margin: -40px auto 40px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    position: relative;
+    z-index: 10;
+}
+
+.filtros-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.filtro-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filtro-item label {
+    font-weight: bold;
+    color: #27738f;
+    font-size: 14px;
+}
+
+.filtro-item input,
+.filtro-item select {
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    transition: border-color 0.3s;
+}
+
+.filtro-item input:focus,
+.filtro-item select:focus {
+    outline: none;
+    border-color: #4d9fb8;
+}
+
+.btn-buscar {
+    grid-column: 1 / -1;
+    background: #f8c537;
+    color: #000;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+.btn-buscar:hover {
+    background: #e6b325;
+    transform: scale(1.05);
+}
+
+/* ==================== FILTROS AVANÇADOS ==================== */
+.filtros-avancados-section {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.filtros-avancados-container {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-filtros-toggle {
+    width: 100%;
+    padding: 15px 20px;
+    background: linear-gradient(135deg, #4d9fb8 0%, #27738f 100%);
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+}
+
+.btn-filtros-toggle:hover {
+    background: linear-gradient(135deg, #27738f 0%, #4d9fb8 100%);
+}
+
+.filtros-avancados-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 25px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.filtro-avancado-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.filtro-avancado-item label {
+    font-weight: bold;
+    color: #27738f;
+    font-size: 14px;
+}
+
+.filtro-avancado-item input[type="range"] {
+    width: 100%;
+    cursor: pointer;
+}
+
+.filtro-avancado-item select {
+    padding: 10px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    background: white;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.filtro-avancado-item select:focus {
+    outline: none;
+    border-color: #4d9fb8;
+}
+
+.comodidades-checkbox {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.comodidades-checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    color: #333;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.comodidades-checkbox input[type="checkbox"] {
+    cursor: pointer;
+    width: 16px;
+    height: 16px;
+}
+
+.btn-aplicar-filtros {
+    grid-column: 1 / -1;
+    background: #f8c537;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-aplicar-filtros:hover {
+    background: #e6b325;
+    transform: translateY(-2px);
+}
+
+/* ==================== LISTA DE HOTÉIS ==================== */
+.hoteis-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+    padding: 60px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5em;
+    color: #2c5364;
+    margin-bottom: 50px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+#a{
+    color: #ffffff;
+}
+
+#b{
+    color: #1a4d6b;
+}
+
+.hoteis-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.hotel-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.hotel-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(44, 83, 100, 0.2);
+}
+
+.hotel-image {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.hotel-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.hotel-card:hover .hotel-image img {
+    transform: scale(1.1);
+}
+
+.hotel-rating {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: linear-gradient(135deg, #2685A8, #1a4d6d);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.9em;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hotel-content {
+    padding: 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.hotel-content h3 {
+    font-size: 1.5em;
+    color: #2c5364;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hotel-location {
+    color: #2685A8;
+    font-size: 0.95em;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.hotel-description {
+    color: #555;
+    font-size: 0.95em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.hotel-amenities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.amenity-badge {
+    display: inline-block;
+    background: rgba(38, 133, 168, 0.1);
+    color: #2685A8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 600;
+    border: 1px solid rgba(38, 133, 168, 0.2);
+    transition: all 0.3s;
+}
+
+.amenity-badge:hover {
+    background: rgba(38, 133, 168, 0.2);
+    border-color: #2685A8;
+}
+
+.hotel-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 15px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.hotel-price {
+    flex: 1;
+}
+
+.price-label {
+    display: block;
+    color: #999;
+    font-size: 0.85em;
+    margin-bottom: 5px;
+}
+
+.price-value {
+    display: block;
+    font-size: 1.8em;
+    color: #2685A8;
+    font-weight: 700;
+}
+
+.btn-reserve-hotel {
+    background: linear-gradient(135deg, #2685A8, #1a4d6d);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    white-space: nowrap;
+    box-shadow: 0 5px 15px rgba(38, 133, 168, 0.3);
+}
+
+.btn-reserve-hotel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(38, 133, 168, 0.4);
+    background: linear-gradient(135deg, #1a4d6d, #0f2a3d);
+}
+
+.btn-reserve-hotel:active {
+    transform: translateY(0);
+}
+
+/* ==================== CATEGORIAS ==================== */
+.categorias-section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.categorias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.categoria-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: all 0.3s;
+    position: relative;
+    height: 180px;
+}
+
+.categoria-card:hover {
+    transform: scale(1.05);
+}
+
+.categoria-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.categoria-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, transparent 100%);
+    padding: 30px 20px 15px;
+    color: white;
+}
+
+.categoria-nome {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.categoria-qtd {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* ==================== RESULTADOS E PAGINAÇÃO ==================== */
+.hoteis-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.resultados-info {
+    background: #e8f4f8;
+    color: #27738f;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.paginacao {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.paginacao button {
+    padding: 10px 15px;
+    border: 2px solid #4d9fb8;
+    background: white;
+    color: #4d9fb8;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.paginacao button:hover {
+    background: #4d9fb8;
+    color: white;
+}
+
+.paginacao button.ativo {
+    background: #f8c537;
+    color: #000;
+    border-color: #f8c537;
+}
+
+.paginacao button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ==================== MODAL ==================== */
+.modal {
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s ease;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 700px;
+    max-height: 90vh;
+    overflow-y: auto;
+    width: 95%;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.modal-close {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #999;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.modal-close:hover {
+    color: #000;
+}
+
+.modal-reserva-content {
+    max-width: 500px;
+}
+
+.hotel-detalhes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hotel-detalhes-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.hotel-detalhes-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 15px;
+}
+
+.hotel-detalhes-title h2 {
+    color: #27738f;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.hotel-detalhes-titulo-local {
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.btn-favoritar {
+    background: white;
+    border: 2px solid #f8c537;
+    color: #f8c537;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-favoritar:hover {
+    background: #f8c537;
+    color: white;
+}
+
+.btn-favoritar.favoritado {
+    background: #f8c537;
+    color: white;
+}
+
+.hotel-detalhes-section {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 15px;
+}
+
+.hotel-detalhes-section h3 {
+    color: #27738f;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.hotel-descricao {
+    color: #555;
+    line-height: 1.6;
+}
+
+.comodidades-detalhes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+}
+
+.comodidade-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    background: #e8f4f8;
+    border-radius: 6px;
+    color: #27738f;
+    font-size: 14px;
+}
+
+.comodidade-item i {
+    font-size: 16px;
+}
+
+.hotel-avaliacoes {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.avaliacao-nota {
+    font-size: 32px;
+    font-weight: bold;
+    color: #f8c537;
+}
+
+.avaliacao-texto {
+    display: flex;
+    flex-direction: column;
+}
+
+.avaliacao-texto strong {
+    color: #27738f;
+}
+
+.avaliacao-texto small {
+    color: #999;
+}
+
+.reserva-info {
+    background: #f0f8fb;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.reserva-info-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.reserva-info-row strong {
+    color: #27738f;
+}
+
+.reserva-total {
+    border-top: 2px solid #4d9fb8;
+    padding-top: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #27738f;
+    display: flex;
+    justify-content: space-between;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.modal-buttons button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-confirmar-reserva {
+    background: #4d9fb8;
+    color: white;
+}
+
+.btn-confirmar-reserva:hover {
+    background: #27738f;
+}
+
+.btn-cancelar {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.btn-cancelar:hover {
+    background: #d0d0d0;
+}
+
+/* ==================== RESPONSIVIDADE ==================== */
+@media screen and (max-width: 1200px) {
+    #header {
+        padding: 10px 20px;
+        gap: 15px;
+    }
+
+    #NomeMarca {
+        font-size: 24px;
+    }
+
+    #Logo {
+        height: 50px;
+    }
+
+    .search-wrapper {
+        max-width: 200px;
+    }
+
+    #main-nav {
+        gap: 20px;
+    }
+
+    .ButtonMenu {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        padding-top: 80px;
+    }
+
+    #header {
+        padding: 10px 15px;
+        gap: 10px;
+    }
+
+    #Logo {
+        height: 40px;
+        margin-right: 5px;
+    }
+
+    #NomeMarca {
+        font-size: 18px;
+    }
+
+    .search-container,
+    #main-nav {
+        display: none;
+    }
+
+    .header-right {
+        margin-left: auto;
+        gap: 15px;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .perfil-container {
+        display: none;
+    }
+
+    .filtros-section {
+        margin: -30px 15px 30px;
+        padding: 20px;
+    }
+
+    .filtros-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .hoteis-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .categorias-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .filtros-avancados-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hoteis-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .modal-content {
+        width: 95%;
+        max-height: 95vh;
+        padding: 20px;
+    }
+
+    .hotel-detalhes-image {
+        height: 250px;
+    }
+
+    footer {
+        padding: 40px 20px 30px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .footer-brand {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .footer-social {
+        flex-direction: column;
+        gap: 15px;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .footer-copyright {
+        margin-top: 20px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    #header {
+        padding: 8px 10px;
+    }
+
+    #NomeMarca {
+        font-size: 16px;
+    }
+
+    #Logo {
+        height: 35px;
+    }
+}
+
+/* ==================== ANIMAÇÕES ==================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hotel-card {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.hotel-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.hotel-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.hotel-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.hotel-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.hotel-card:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.hotel-card:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+/* ==================== CONTAINER ==================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==================== DIFERENCIAIS HOTÉIS ==================== */
+.diferenciais-hoteis-section {
+    background: linear-gradient(135deg, #f5f5f5 0%, #e8f4f8 100%);
+    padding: 80px 20px;
+}
+
+.diferenciais-hoteis-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.diferencial-hotel-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.diferencial-hotel-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.diferencial-hotel-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #4d9fb8, #2c5f7f);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 32px;
+    color: white;
+}
+
+.diferencial-hotel-card h3 {
+    font-size: 22px;
+    color: #27738f;
+    margin-bottom: 15px;
+}
+
+.diferencial-hotel-card p {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* ==================== ESTATÍSTICAS ==================== */
+.stats-section {
+    background: linear-gradient(135deg, #4d9fb8, #2c5f7f);
+    padding: 60px 20px;
+    color: white;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 56px;
+    font-weight: bold;
+    color: #f8c537;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-size: 18px;
+    color: white;
+    opacity: 0.9;
+}
+
+/* ==================== DEPOIMENTOS HOTÉIS ==================== */
+.depoimentos-hoteis-section {
+    background: white;
+    padding: 80px 20px;
+}
+
+.depoimentos-hoteis-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.depoimento-hotel-card {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.depoimento-hotel-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.depoimento-stars {
+    color: #f8c537;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.depoimento-hotel-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+.depoimento-author {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.depoimento-author img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.depoimento-author strong {
+    display: block;
+    color: #27738f;
+    font-size: 16px;
+}
+
+.depoimento-author span {
+    display: block;
+    color: #999;
+    font-size: 14px;
+}
+
+/* ==================== CTA HOTÉIS ==================== */
+.cta-hoteis-section {
+    background: linear-gradient(135deg, #f8c537, #e6b325);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.cta-hoteis-section h2 {
+    font-size: 48px;
+    color: #2c5f7f;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.cta-hoteis-section p {
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.btn-cta-hoteis {
+    padding: 18px 50px;
+    background: #2c5f7f;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-cta-hoteis:hover {
+    background: #1a4d6b;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
